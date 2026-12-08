@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Parsiusti repozitorija
-      - uses: actions/checkout@v6
+        uses: actions/checkout@v6
       - name: Patikrinti sveikinimo scripta
-      - run: ./pavyzdziai/sveikas-testas.sh
+        run: ./pavyzdziai/sveikas-testas.sh
         working-directory: failai
