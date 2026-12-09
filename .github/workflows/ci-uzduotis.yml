@@ -1,0 +1,22 @@
+me: CI uzduotis
+on: push
+
+jobs:
+  patikros prekes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: parsiusti prekes repo
+        uses: actions/checkout@v6
+      - name: patikrinti prekes scripta
+        run: ./prekes/prekes-testas.sh
+        working-directory: failai
+    patikros vaisiai:
+    runs-on: ubuntu-latest
+    steps:
+      - name: parsiusti vaisiai repo
+        uses: actions/checkout@v6
+      - name: patikrinti vaisiai scripta
+        run: ./vaisiai/vaisiai-testas.sh
+        working-directory: failai
+
+
