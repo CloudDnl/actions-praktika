@@ -2,7 +2,7 @@ me: CI uzduotis
 on: push
 
 jobs:
-  patikros prekes:
+  PatikrosPrekes:
     runs-on: ubuntu-latest
     steps:
       - name: parsiusti prekes repo
@@ -10,7 +10,8 @@ jobs:
       - name: patikrinti prekes scripta
         run: ./prekes/prekes-testas.sh
         working-directory: failai
-    patikros vaisiai:
+
+  PatikrosVaisiai:
     runs-on: ubuntu-latest
     steps:
       - name: parsiusti vaisiai repo
