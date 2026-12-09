@@ -1,4 +1,4 @@
-me: CI uzduotis
+name: CI uzduotis
 on: push
 
 jobs:
