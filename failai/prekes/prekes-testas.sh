@@ -3,10 +3,9 @@
 #. ./prekes.sh | exit 1
 
 #echo "Testas: $?"
-S=./prekes.sh
+S=./prekes/prekes.sh
 PASS=0
 FAIL=0
-
 
 # 1. Dvi prekės: visas tekstas ir kodas 0
 OUT=$("$S" Duona Batonas 2>/dev/null)
@@ -19,8 +18,6 @@ else
   echo "❌ Dvi prekės (kodas: $KODAS): $OUT"
   FAIL=$((FAIL + 1))
 fi
-
-
 
 # 2. Be argumento: stdout tuščias, kodas 2
 OUT=$("$S" 2>/dev/null)
@@ -45,6 +42,5 @@ else
   echo "❌ Instrukcija (kodas: $KODAS): $KLAIDA"
   FAIL=$((FAIL + 1))
 fi
-
 
 echo "Išlaikyta testu: $PASS / $((PASS + FAILL))"

@@ -1,0 +1,319 @@
+PatikrosVaisiai	Set up job	﻿2026-12-09T15:56:49.1620234Z Current runner version: '2.338.2'
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1637898Z ##[group]Runner Image Provisioner
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1638557Z Hosted Compute Agent
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1638943Z Version: 20261207.648
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1639345Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1639779Z Build Date: 2026-12-07T12:11:09Z
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1640187Z Worker ID: {4b7bf929-19b6-4803-9e47-306613c12d30}
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1640621Z Region: westus2
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1640951Z Cloud: Azure
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1641298Z ##[endgroup]
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1642110Z ##[group]Operating System
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1642468Z Ubuntu
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1642823Z 26.04.1
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1643161Z LTS
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1643503Z ##[endgroup]
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1643869Z ##[group]Runner Image
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1644217Z Image: ubuntu-26.04
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1644575Z Version: 20261207.23.1
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1645179Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261207.23/images/ubuntu/Ubuntu2604-Readme.md
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1646388Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261207.23
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1646927Z ##[endgroup]
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1647663Z ##[group]GITHUB_TOKEN Permissions
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1648886Z Contents: read
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1649265Z Metadata: read
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1649636Z Packages: read
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1649955Z ##[endgroup]
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1651544Z Secret source: Actions
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1652069Z Cache mode: write
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1652735Z Prepare workflow directory
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1854334Z Prepare all required actions
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.1898051Z Getting action download info
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.6577063Z Download action repository 'actions/checkout@v6' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+PatikrosVaisiai	Set up job	2026-12-09T15:56:49.8379160Z Complete job name: PatikrosVaisiai
+PatikrosVaisiai	parsiusti vaisiai repo	﻿2026-12-09T15:56:49.8984461Z ##[group]Run actions/checkout@v6
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8984922Z with:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8985191Z   repository: CloudDnl/actions-praktika
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8987289Z   token: ***
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8987537Z   ssh-strict: true
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8987790Z   ssh-user: git
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8988048Z   persist-credentials: true
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8988326Z   clean: true
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8988592Z   sparse-checkout-cone-mode: true
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8988891Z   fetch-depth: 1
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8989144Z   fetch-tags: false
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8989401Z   show-progress: true
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8989659Z   lfs: false
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8989898Z   submodules: false
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8990155Z   set-safe-directory: true
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8990448Z   allow-unsafe-pr-checkout: false
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:49.8990911Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0812552Z Syncing repository: CloudDnl/actions-praktika
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0813738Z ##[group]Getting Git version info
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0814288Z Working directory is '/home/runner/work/actions-praktika/actions-praktika'
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0815139Z [command]/usr/bin/git version
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0815605Z git version 2.56.1
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0826117Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0835698Z Temporarily overriding HOME='/home/runner/work/_temp/7f82b2f0-8d10-4cfb-a0de-00d2677f3f16' before making global git config changes
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0837042Z Adding repository directory to the temporary git global config as a safe directory
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0839391Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/actions-praktika/actions-praktika
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0894474Z Deleting the contents of '/home/runner/work/actions-praktika/actions-praktika'
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0897432Z ##[group]Determining repository object format
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0898801Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0899465Z ##[group]Initializing the repository
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.0902459Z [command]/usr/bin/git init /home/runner/work/actions-praktika/actions-praktika
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1007669Z hint: Using 'master' as the name for the initial branch. This default branch name
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1008669Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1009449Z hint: to use in all of your new repositories, which will suppress this warning,
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1009852Z hint: call:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1010074Z hint:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1010376Z hint: 	git config --global init.defaultBranch <name>
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1010715Z hint:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1011149Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1011678Z hint: 'development'. The just-created branch can be renamed via this command:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1012075Z hint:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1012306Z hint: 	git branch -m <name>
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1012563Z hint:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1012904Z hint: Disable this message with "git config set advice.defaultBranchName false"
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1017118Z Initialized empty Git repository in /home/runner/work/actions-praktika/actions-praktika/.git/
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1036245Z [command]/usr/bin/git remote add origin https://github.com/CloudDnl/actions-praktika
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1078965Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1079649Z ##[group]Disabling automatic garbage collection
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1082500Z [command]/usr/bin/git config --local gc.auto 0
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1126368Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1127591Z ##[group]Setting up auth
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1128225Z Removing SSH command configuration
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1131458Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1161454Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1558891Z Removing HTTP extra header
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1564366Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1594339Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1805701Z Removing includeIf entries pointing to credentials config files
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1811401Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.1839458Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2052008Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2082999Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path /home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2109059Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2136784Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2161835Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2190497Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2190920Z ##[group]Fetching the repository
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.2195975Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +fc4f4347b851297335840ecff3b99c30ba4a73e7:refs/remotes/origin/main
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5018766Z From https://github.com/CloudDnl/actions-praktika
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5019593Z  * [new ref]         fc4f4347b851297335840ecff3b99c30ba4a73e7 -> origin/main
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5027498Z [command]/usr/bin/git branch --list --remote origin/main
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5048887Z   origin/main
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5054584Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5074034Z fc4f4347b851297335840ecff3b99c30ba4a73e7
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5078156Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5078899Z ##[group]Determining the checkout info
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5079520Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5081097Z [command]/usr/bin/git sparse-checkout disable
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5120915Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5145444Z ##[group]Checking out the ref
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5147742Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5201476Z Switched to a new branch 'main'
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5205906Z branch 'main' set up to track 'origin/main'.
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5210292Z ##[endgroup]
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5244338Z [command]/usr/bin/git log -1 --format=%H
+PatikrosVaisiai	parsiusti vaisiai repo	2026-12-09T15:56:50.5265514Z fc4f4347b851297335840ecff3b99c30ba4a73e7
+PatikrosVaisiai	patikrinti vaisiai scripta	﻿2026-12-09T15:56:50.5446338Z ##[group]Run ./vaisiai/vaisiai-testas.sh
+PatikrosVaisiai	patikrinti vaisiai scripta	2026-12-09T15:56:50.5446797Z ^[[36;1m./vaisiai/vaisiai-testas.sh^[[0m
+PatikrosVaisiai	patikrinti vaisiai scripta	2026-12-09T15:56:50.5480337Z shell: /usr/bin/bash -e {0}
+PatikrosVaisiai	patikrinti vaisiai scripta	2026-12-09T15:56:50.5480663Z ##[endgroup]
+PatikrosVaisiai	patikrinti vaisiai scripta	2026-12-09T15:56:50.5582821Z ./vaisiai/vaisiai-testas.sh: line 7: ./vaisiai.sh: No such file or directory
+PatikrosVaisiai	patikrinti vaisiai scripta	2026-12-09T15:56:50.5585057Z ❌ Du vaisiai (kodas 127): 
+PatikrosVaisiai	patikrinti vaisiai scripta	2026-12-09T15:56:50.5585645Z Kodas: 0 / 1
+PatikrosVaisiai	Post parsiusti vaisiai repo	﻿2026-12-09T15:56:50.5680308Z Post job cleanup.
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6249315Z [command]/usr/bin/git version
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6267261Z git version 2.56.1
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6293721Z Temporarily overriding HOME='/home/runner/work/_temp/8c68c7e6-c2de-47e9-a631-a61ef24c70c1' before making global git config changes
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6295450Z Adding repository directory to the temporary git global config as a safe directory
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6299852Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/actions-praktika/actions-praktika
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6329001Z Removing SSH command configuration
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6333546Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6363736Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6603438Z Removing HTTP extra header
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6604792Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6639320Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6877606Z Removing includeIf entries pointing to credentials config files
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6890462Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6908237Z includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6909516Z includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6925984Z includeif.gitdir:/github/workspace/.git.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6926504Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6927723Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6955930Z /home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6957359Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path /home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6979670Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.6999500Z /home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7007439Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7034465Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7052864Z /github/runner_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7058654Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7085090Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7103294Z /github/runner_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7108921Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7136935Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PatikrosVaisiai	Post parsiusti vaisiai repo	2026-12-09T15:56:50.7354939Z Removing credentials config '/home/runner/work/_temp/git-credentials-22f3652e-f13b-45fc-a451-ed36a36750a5.config'
+PatikrosVaisiai	Complete job	﻿2026-12-09T15:56:50.7480393Z Cleaning up orphan processes
+PatikrosPrekes	Set up job	﻿2026-12-09T15:56:49.6761813Z Current runner version: '2.338.2'
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6778314Z ##[group]Runner Image Provisioner
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6779162Z Hosted Compute Agent
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6779585Z Version: 20261111.635
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6780050Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6780579Z Build Date: 2026-11-11T01:49:01Z
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6781097Z Worker ID: {07b0cef7-25a2-467f-9f46-4e12b851236c}
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6781629Z Region: us-west-2
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6782022Z Cloud: AWS
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6782401Z ##[endgroup]
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6783391Z ##[group]Operating System
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6783819Z Ubuntu
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6784414Z 26.04.1
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6784794Z LTS
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6785143Z ##[endgroup]
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6785552Z ##[group]Runner Image
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6786014Z Image: ubuntu-26.04
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6786426Z Version: 20261129.15.1
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6787173Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6788456Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6789176Z ##[endgroup]
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6790023Z ##[group]GITHUB_TOKEN Permissions
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6791598Z Contents: read
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6792018Z Metadata: read
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6792432Z Packages: read
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6792815Z ##[endgroup]
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6794741Z Secret source: Actions
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6795399Z Cache mode: write
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.6796080Z Prepare workflow directory
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.7015376Z Prepare all required actions
+PatikrosPrekes	Set up job	2026-12-09T15:56:49.7064863Z Getting action download info
+PatikrosPrekes	Set up job	2026-12-09T15:56:50.1106083Z Download action repository 'actions/checkout@v6' (SHA:d23441a48e516b6c34aea4fa41551a30e30af803)
+PatikrosPrekes	Set up job	2026-12-09T15:56:52.2649020Z Complete job name: PatikrosPrekes
+PatikrosPrekes	parsiusti prekes repo	﻿2026-12-09T15:56:52.3308562Z ##[group]Run actions/checkout@v6
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3309612Z with:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3310394Z   repository: CloudDnl/actions-praktika
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3316270Z   token: ***
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3317051Z   ssh-strict: true
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3317800Z   ssh-user: git
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3318541Z   persist-credentials: true
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3319316Z   clean: true
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3320044Z   sparse-checkout-cone-mode: true
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3320936Z   fetch-depth: 1
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3321641Z   fetch-tags: false
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3322400Z   show-progress: true
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3323130Z   lfs: false
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3323867Z   submodules: false
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3324808Z   set-safe-directory: true
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3325624Z   allow-unsafe-pr-checkout: false
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:52.3326714Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4833890Z Syncing repository: CloudDnl/actions-praktika
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4835600Z ##[group]Getting Git version info
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4836389Z Working directory is '/home/runner/work/actions-praktika/actions-praktika'
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4837419Z [command]/usr/bin/git version
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4837737Z git version 2.56.1
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4851283Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4859958Z Temporarily overriding HOME='/home/runner/work/_temp/eb404b6d-75e7-402b-9447-937f0d84ac4d' before making global git config changes
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4861039Z Adding repository directory to the temporary git global config as a safe directory
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4863541Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/actions-praktika/actions-praktika
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4939723Z Deleting the contents of '/home/runner/work/actions-praktika/actions-praktika'
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4942139Z ##[group]Determining repository object format
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4948003Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4948652Z ##[group]Initializing the repository
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.4954547Z [command]/usr/bin/git init /home/runner/work/actions-praktika/actions-praktika
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5931283Z hint: Using 'master' as the name for the initial branch. This default branch name
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5932137Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5932607Z hint: to use in all of your new repositories, which will suppress this warning,
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5933054Z hint: call:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5933295Z hint:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5933600Z hint: 	git config --global init.defaultBranch <name>
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5934172Z hint:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5934566Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5935056Z hint: 'development'. The just-created branch can be renamed via this command:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5935425Z hint:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5935676Z hint: 	git branch -m <name>
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5935971Z hint:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5936319Z hint: Disable this message with "git config set advice.defaultBranchName false"
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5959248Z Initialized empty Git repository in /home/runner/work/actions-praktika/actions-praktika/.git/
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.5966315Z [command]/usr/bin/git remote add origin https://github.com/CloudDnl/actions-praktika
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6023859Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6024892Z ##[group]Disabling automatic garbage collection
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6027267Z [command]/usr/bin/git config --local gc.auto 0
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6045731Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6046608Z ##[group]Setting up auth
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6046974Z Removing SSH command configuration
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6049621Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.6072916Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.9812165Z Removing HTTP extra header
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.9816501Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:56.9836044Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0006248Z Removing includeIf entries pointing to credentials config files
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0006844Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0028177Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0195866Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0218512Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path /home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0238157Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0262440Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0281996Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0304433Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0304828Z ##[group]Fetching the repository
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.0309435Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +fc4f4347b851297335840ecff3b99c30ba4a73e7:refs/remotes/origin/main
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4418212Z From https://github.com/CloudDnl/actions-praktika
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4418759Z  * [new ref]         fc4f4347b851297335840ecff3b99c30ba4a73e7 -> origin/main
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4424705Z [command]/usr/bin/git branch --list --remote origin/main
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4439597Z   origin/main
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4445821Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4458808Z fc4f4347b851297335840ecff3b99c30ba4a73e7
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4461248Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4461631Z ##[group]Determining the checkout info
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4462121Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4465470Z [command]/usr/bin/git sparse-checkout disable
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4511667Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4529826Z ##[group]Checking out the ref
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4532475Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4598761Z Switched to a new branch 'main'
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4607405Z branch 'main' set up to track 'origin/main'.
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4610443Z ##[endgroup]
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4650922Z [command]/usr/bin/git log -1 --format=%H
+PatikrosPrekes	parsiusti prekes repo	2026-12-09T15:56:57.4666016Z fc4f4347b851297335840ecff3b99c30ba4a73e7
+PatikrosPrekes	patikrinti prekes scripta	﻿2026-12-09T15:56:57.4823555Z ##[group]Run ./prekes/prekes-testas.sh
+PatikrosPrekes	patikrinti prekes scripta	2026-12-09T15:56:57.4824278Z ^[[36;1m./prekes/prekes-testas.sh^[[0m
+PatikrosPrekes	patikrinti prekes scripta	2026-12-09T15:56:57.4844660Z shell: /usr/bin/bash -e {0}
+PatikrosPrekes	patikrinti prekes scripta	2026-12-09T15:56:57.4845020Z ##[endgroup]
+PatikrosPrekes	patikrinti prekes scripta	2026-12-09T15:56:57.4925020Z ❌ Dvi prekės (kodas: 127): 
+PatikrosPrekes	patikrinti prekes scripta	2026-12-09T15:56:57.4929397Z ✅ Be argumento veikia
+PatikrosPrekes	patikrinti prekes scripta	2026-12-09T15:56:57.4935143Z ❌ Instrukcija (kodas: 127): ./prekes/prekes-testas.sh: line 38: ./prekes.sh: No such file or directory
+PatikrosPrekes	patikrinti prekes scripta	2026-12-09T15:56:57.4935646Z Išlaikyta testu: 1 / 1
+PatikrosPrekes	Post parsiusti prekes repo	﻿2026-12-09T15:56:57.5024829Z Post job cleanup.
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5671601Z [command]/usr/bin/git version
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5695967Z git version 2.56.1
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5720336Z Temporarily overriding HOME='/home/runner/work/_temp/a1bf1d90-fcc9-4c15-b93e-3c73e7af1409' before making global git config changes
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5721364Z Adding repository directory to the temporary git global config as a safe directory
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5723033Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/actions-praktika/actions-praktika
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5743479Z Removing SSH command configuration
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5748681Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5770489Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5933845Z Removing HTTP extra header
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5937830Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.5958954Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6159695Z Removing includeIf entries pointing to credentials config files
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6163262Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6177371Z includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6178276Z includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6179112Z includeif.gitdir:/github/workspace/.git.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6179702Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6182863Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6196687Z /home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6202926Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git.path /home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6223837Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6237681Z /home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6244192Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/actions-praktika/actions-praktika/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6268060Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6281633Z /github/runner_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6286892Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6309786Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6323154Z /github/runner_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6328073Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6348832Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PatikrosPrekes	Post parsiusti prekes repo	2026-12-09T15:56:57.6517454Z Removing credentials config '/home/runner/work/_temp/git-credentials-6b1bbee1-2c2d-4635-b9b2-1605aef62011.config'
+PatikrosPrekes	Complete job	﻿2026-12-09T15:56:57.6607247Z Cleaning up orphan processes

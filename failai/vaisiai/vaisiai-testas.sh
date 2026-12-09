@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-S=./vaisiai.sh
+S=./vaisiai/vaisiai.sh
 PASS=0
 FAIL=0
 
