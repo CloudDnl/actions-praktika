@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 if (($# == 0)); then
-  echo "Naudojimas: pateik bent vieną prekę" >&2
+  echo "Naudojimas: pateik bent vieną produkta" >&2
   exit 2
 fi
 
