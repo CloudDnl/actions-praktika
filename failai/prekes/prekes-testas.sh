@@ -43,4 +43,4 @@ else
   FAIL=$((FAIL + 1))
 fi
 
-echo "Išlaikyta testu: $PASS / $((PASS + FAILL))"
+echo "Išlaikyta testu: $PASS / $((PASS + FAIL))"
