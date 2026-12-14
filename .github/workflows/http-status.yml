@@ -1,5 +1,5 @@
 name: http status patikra
-on: 
+on:
   push:
   pull_request:
 
