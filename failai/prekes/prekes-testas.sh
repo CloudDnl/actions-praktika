@@ -11,36 +11,39 @@ FAIL=0
 OUT=$("$S" Duona Batonas 2>/dev/null)
 KODAS=$?
 
-if [[ "$OUT" = $'Prekė: Duona\nPrekė: Batonas' ]]; then
-  echo "✅ Dvi prekės"
+if [[ "$OUT" = $'Produktas: Duona\nProduktas: Batonas' && $KODAS -eq 0 ]]; then
+  echo "✅ Du produktai"
   PASS=$((PASS + 1))
 else
-  echo "❌ Dvi prekės (kodas: $KODAS): $OUT"
+  echo "❌ Du produktai (kodas: $KODAS): $OUT"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
 # 2. Be argumento: stdout tuščias, kodas 2
 OUT=$("$S" 2>/dev/null)
 KODAS=$?
 
-if [[ -z "$OUT" ]]; then
+if [[ -z "$OUT" && $KODAS -eq 2 ]]; then
   echo "✅ Be argumento veikia"
   PASS=$((PASS + 1))
 else
   echo "❌ Be argumento neveikia (kodas: $KODAS): $OUT"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
 # 3. Be argumento: instrukcija stderr sraute
 KLAIDA=$("$S" 2>&1 >/dev/null)
 KODAS=$?
 
-if [[ "$KLAIDA" == 'Naudojimas: pateik bent vieną prekę' ]]; then
+if [[ "$KLAIDA" == 'Naudojimas: pateik bent vieną produkta' ]]; then
   echo "✅ Instrukcija stderr sraute"
   PASS=$((PASS + 1))
 else
   echo "❌ Instrukcija (kodas: $KODAS): $KLAIDA"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
-echo "Išlaikyta testu: $PASS / $((PASS + FAILL))"
+echo "Išlaikyta testu: $PASS / $((PASS + FAIL))"
