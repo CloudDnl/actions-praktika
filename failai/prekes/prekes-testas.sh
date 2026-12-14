@@ -17,6 +17,7 @@ if [[ "$OUT" = $'Prekė: Duona\nPrekė: Batonas' && $KODAS -eq 0 ]]; then
 else
   echo "❌ Dvi prekės (kodas: $KODAS): $OUT"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
 # 2. Be argumento: stdout tuščias, kodas 2
@@ -29,6 +30,7 @@ if [[ -z "$OUT" && $KODAS -eq 2 ]]; then
 else
   echo "❌ Be argumento neveikia (kodas: $KODAS): $OUT"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
 # 3. Be argumento: instrukcija stderr sraute
@@ -41,6 +43,7 @@ if [[ "$KLAIDA" == 'Naudojimas: pateik bent vieną prekę' ]]; then
 else
   echo "❌ Instrukcija (kodas: $KODAS): $KLAIDA"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
 echo "Išlaikyta testu: $PASS / $((PASS + FAIL))"
