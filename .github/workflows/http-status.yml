@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: temp name
-      - uses: actions/checkout@v6
+        uses: actions/checkout@v6
         run: ./http-status-testas.sh
         working-directory: failai
 
