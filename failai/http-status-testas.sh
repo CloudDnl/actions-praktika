@@ -10,6 +10,7 @@ if ./failai/http-status.sh 200 >/dev/null 2>&1; then
 else
   echo "200 patikra nepavyko"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
 # 500 should fail
@@ -19,6 +20,7 @@ if ! ./failai/http-status.sh 500 >/dev/null 2>&1; then
 else
   echo "500 patikra nepavyko"
   FAIL=$((FAIL + 1))
+  exit 1
 fi
 
 echo "Pavyko: $PASS is $((PASS + FAIL))"
