@@ -1,7 +1,5 @@
 name: http status patikra
-on:
-  push:
-  pull_request:
+on: push
 
 jobs:
   test:
