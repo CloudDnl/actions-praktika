@@ -5,8 +5,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: temp name
+      - name: cehckout
         uses: actions/checkout@v6
+
+      - name: run http status test
         run: ./http-status-testas.sh
         working-directory: failai
 
