@@ -1,0 +1,12 @@
+name: http status patikra
+on: push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: temp name
+      - uses: actions/checkout@v6
+        run: ./http-status-testas.sh
+        working-directory: failai
+
