@@ -16,7 +16,7 @@ else
 fi
 
 # Patikra 2: vienas vaisius Obuolys (nauja)
-OUT=$("$S" Obuoly)
+OUT=$("$S" Obuolys)
 KODAS=$?
 
 if [ "$OUT" == "Pasirinktas vaisius: Obuolys" ] && [ "$KODAS" -eq 0 ]; then
