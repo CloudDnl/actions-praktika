@@ -10,11 +10,11 @@ KODAS=$?
 if [ "$OUT" == $'Vaisius: Obuolys\nVaisius: Burokas' ] && [ "$KODAS" -eq 0 ]; then
   echo "✅ Du vaisiai"
   PASS=$((PASS + 1))
+  echo "Praeita: $PASS / $((PASS + FAIL))"
   exit 0
 else
   echo "❌ Du vaisiai (kodas $KODAS): $OUT"
   FAIL=$((FAIL + 1))
+  echo "Praeita: $PASS / $((PASS + FAIL))"
   exit 1
 fi
-
-echo "Kodas: $PASS / $((PASS + FAIL))"
