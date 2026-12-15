@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-
+#temp comment
 S=./vaisiai/vaisiai.sh
 PASS=0
 FAIL=0
